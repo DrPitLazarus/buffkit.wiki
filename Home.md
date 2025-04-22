@@ -2,11 +2,21 @@ Welcome to the BuffKit wiki!
 
 Features of BuffKit will be documented here.
 
-When BuffKit is installed, you'll see a message in chat and a BuffKit button in the bottom-right near options.
-
+When BuffKit is installed, you'll see a message in chat and a BuffKit button in the bottom-right near options.  
 ![image](https://github.com/user-attachments/assets/9ece9831-75b5-4544-a7b9-cb498734b4dc)
 
-Click the BuffKit button to access its settings to enable/disable/customize features. Click categories to expand/collapse settings. Currently, there is no in-game description of what setting does besides its name. BuffKit settings cannot be modified inside a running match.
-
+Click the BuffKit button to access its settings to enable/disable/customize features. Click categories to expand/collapse settings. Currently, there is no in-game description of what setting does besides its name. BuffKit settings cannot be modified inside a running match.  
 ![image](https://github.com/user-attachments/assets/2cbdca7f-8b2b-4662-ba77-f425e690c21b)
 
+# Features
+
+## Loadout Viewer
+Allows you to see ship and player loadouts all at once. Click/hover over gun/player loadouts to see tooltips. You can customize what tools you see per class, special abilities (PvE), faction, and the profile button.  
+![image](https://github.com/user-attachments/assets/3be1f3b0-4524-492c-9647-ac6d94defc69)
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/bd1a469d-456c-4b48-b4a3-eae484f37cac)  
+![image](https://github.com/user-attachments/assets/71884b5b-12f9-4afc-b115-3f39e79f792c)  
+![image](https://github.com/user-attachments/assets/d883614c-6805-46c5-86d9-3eee183ba5cd)  
+</details>

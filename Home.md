@@ -20,3 +20,14 @@ Allows you to see ship and player loadouts all at once. Click/hover over gun/pla
 ![image](https://github.com/user-attachments/assets/71884b5b-12f9-4afc-b115-3f39e79f792c)  
 ![image](https://github.com/user-attachments/assets/d883614c-6805-46c5-86d9-3eee183ba5cd)  
 </details>
+
+## Loadout Manager
+Allows you to automatically accept loadout recommendations (class and loadout). There is currently no notification when a loadout is auto accepted.  
+You can set your preferred tool order and spotting tool when accepting recommendations. Auto accept isn't required for the sort function to work.
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/7c3261b6-c1fe-4433-8379-873c300bbb9d)  
+![image](https://github.com/user-attachments/assets/43059043-e253-4b80-8db6-dea51a36eb73)  
+![image](https://github.com/user-attachments/assets/bb9e88c1-46ce-4734-b18d-050278dd715f)
+</details>

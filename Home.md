@@ -31,3 +31,13 @@ You can set your preferred tool order and spotting tool when accepting recommend
 ![image](https://github.com/user-attachments/assets/43059043-e253-4b80-8db6-dea51a36eb73)  
 ![image](https://github.com/user-attachments/assets/bb9e88c1-46ce-4734-b18d-050278dd715f)
 </details>
+
+## Info Panels
+Replaces tooltips/stat panels with detailed ones.  
+![image](https://github.com/user-attachments/assets/e45c6180-640a-470e-8bda-05a4f35d7fa6)  
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/f8f58eb0-0145-486f-8fa8-33b55161f25c)
+
+</details>

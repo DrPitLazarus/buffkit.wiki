@@ -41,3 +41,14 @@ Replaces tooltips/stat panels with detailed ones.
 ![image](https://github.com/user-attachments/assets/f8f58eb0-0145-486f-8fa8-33b55161f25c)
 
 </details>
+
+## Item Selection
+Replaces item selection panels with custom ones. Mainly changes it from pages to scrollable.  
+If `item selection panel` is enabled and `gun selection panel` is disabled, the gun selection will use the item selection panel. The only difference seems to be the scrollbar and different gun sort order.
+![image](https://github.com/user-attachments/assets/e390582e-e9b9-43f8-9eb5-9168b1a40b22)
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/48047c79-fa34-49c0-9ebe-caa180b607ca)
+
+</details>

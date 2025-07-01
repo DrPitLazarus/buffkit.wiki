@@ -176,3 +176,25 @@ Tools for referees.
 ![image](https://github.com/user-attachments/assets/d7bf15f8-d5a3-40cf-a710-a541c73d7d52)
 
 </details>
+
+## Ship Loadout Notes
+- **ShipLoadoutNotes** ([SCS 489](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS489)): 
+  - Adds a text box on the ship customization screen where you can set a note per ship loadout. Setting enabled by default. 
+  - Announce to Crew feature: Captains can send their note to crew chat.
+  - You can use `<slot1><slot2><slot3>` tags to insert player names from those slots. If no player in the slot, the tag stays.
+  - A blank line between notes will send in a separate chat message. 
+    - A chat message is limited to about 490 characters. 
+    - If you exceed that, your message will be cut off. To prevent this, add a blank line.
+  - Notes are limited to 1,000 characters (almost a whole expanded chat window). 
+  - Announcing has a 15 second cooldown and sends a maximum of 4 chat messages.
+  - The Announce to Crew button will appear under the text box when these are true: 
+    - Player is the captain, Note is not empty, and Not on cooldown.
+  - The save button will appear if there are changes made.
+  - `ship loadout notes > ship loadout notes`  
+  ![Screenshot](https://github.com/trgk/buffkit/assets/17520601/aa492484-58b6-45ec-8ce4-b18a6c786074)
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/39700938-36c4-4248-9c1b-2cd7d1318a98)
+
+</details>

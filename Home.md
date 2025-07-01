@@ -198,3 +198,20 @@ Tools for referees.
 ![image](https://github.com/user-attachments/assets/39700938-36c4-4248-9c1b-2cd7d1318a98)
 
 </details>
+
+## Skirmish Alerts
+- **SkirmishAlerts** ([SCS 491.1](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS491.1)): 
+  - Displays objective progress alerts in modes that currently do not use them. Settings enabled by default.
+  - Currently supports Deathmatch.
+    - Last kill is not (but sometimes?) reported by the server. Logs final score on match end.  
+  - `skirmish alerts > skirmish alerts`
+  - `skirmish alerts > log alerts in chat`
+  - `skirmish alerts > alerts have sound`
+  - `skirmish alerts > spectator only`  
+![SkirmishAlertsDeathmatch](https://github.com/trgk/buffkit/assets/17520601/6766bc91-583e-4b73-aadb-c05cc849ece1)
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/5e9919f6-202e-4980-8e39-1773e0c9dd14)
+
+</details>

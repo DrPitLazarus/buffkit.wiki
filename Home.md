@@ -134,7 +134,7 @@ Tools for referees.
   - In the lobby mod change map screen, filter options to DM/VIP maps. Setting enabled by default.
   - `ref tools > only show DM maps`
 - **ChaosRandomizer**:
-  - Displays a panel on the right in the lobby. 
+  - Displays a panel on the right in the lobby. Setting disabled by default.
   - Button to randomize pilots and gunners. 
   - Button to announce randomized players in match chat.
   - `ref tools > chaos randomizer`

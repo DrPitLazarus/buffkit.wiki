@@ -26,7 +26,7 @@ Allows you to automatically accept loadout recommendations (class and loadout). 
 You can set your preferred tool order and spotting tool when accepting recommendations. Auto accept isn't required for the sort function to work.  
 ![image](https://github.com/user-attachments/assets/38b6e154-8c52-4944-9beb-93026a354d64)
 
-- **CopyShipLoadout** (SCS 550): 
+- **CopyShipLoadout** ([SCS 550](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS550)): 
   - Adds a "Copy Loadout" button to the footer of the UIShipCustomizationScreen. Works for your own ship and previewing other player's ships. (Yes, you can use this to mirror ships.)
   - When clicked, you are prompted to select which ship preset you want to save to. Choices will show preset names if set. If copied ship model is the same as your active ship, "(active)" is added to your active preset.
   - Press OK and your active ship is now the ship you copied. Displays a brief notification if enabled. "Ship loadout copied to {shipModelName} in preset {presetNumber}."
@@ -97,5 +97,21 @@ Misc settings and fixes.
 <details><summary>Settings</summary>
 
 ![image](https://github.com/user-attachments/assets/d0aeaeaa-7a16-4ce5-8d54-7badbb73e259)
+
+</details>
+
+## Mod Match Timer Fix
+- **ModMatchTimerFix** ([SCS 489](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS489)): 
+  - Fixes the placement of the timer so it does not overlap the captain's order UI. Enabled by default.
+  - Moves the timer down if the captain's order UI is active. If inactive, the timer is in its original position.
+  - Updates the appearance to match the PvE timer UI. Settings are available to revert these changes individually.
+  - `mod match timer fix > hide minute leading zero`
+  - `mod match timer fix > change font color to white` from yellow.
+  - `mod match timer fix > use serif font` from `Roboto Regular` to `PenumbraHalfSerifStd Reg`.
+![](https://github.com/trgk/buffkit/assets/17520601/50e5291d-efd1-4b9f-bf52-01dea4638628)
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/48047c79-fa34-49c0-9ebe-caa180b607ca)
 
 </details>

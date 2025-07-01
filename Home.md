@@ -215,3 +215,20 @@ Tools for referees.
 ![image](https://github.com/user-attachments/assets/5e9919f6-202e-4980-8e39-1773e0c9dd14)
 
 </details>
+
+## Speedometer
+- **Speedometer** ([SCS 491.1](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS491.1)): 
+  - Finally see how fast your ship is in numbers! Disabled by default.
+  - Captain only. Not for PvP. Available in Practice, Pirate Deathmatch, Jester's Parade, and PvE modes. Not supported for spectators. Overlay displayed above hotbar.
+  - Meters: 
+    - Speed: Horizontal m/s, Vertical m/s, Rotation degrees/s
+    - Position: X east/west, Y altitude, Z north/south (X0, Z0 is map center).
+  - Settings available per meter. First column will be centered if only 3 or less meters are shown.
+  - `speedometer > speedometer`  
+![image](https://github.com/user-attachments/assets/9ddbca1a-2c98-44bb-a908-ead2fbad2d09)
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/2b5a22b8-bccc-4326-95c6-ee97a9d8832d)
+
+</details>

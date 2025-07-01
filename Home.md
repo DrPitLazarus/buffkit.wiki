@@ -6,7 +6,7 @@ When BuffKit is installed, you'll see a message in chat and a BuffKit button in 
 ![image](https://github.com/user-attachments/assets/9ece9831-75b5-4544-a7b9-cb498734b4dc)
 
 Click the BuffKit button to access its settings to enable/disable/customize features. Click categories to expand/collapse settings. Currently, there is no in-game description of what setting does besides its name. BuffKit settings cannot be modified inside a running match.  
-![image](https://github.com/user-attachments/assets/2cbdca7f-8b2b-4662-ba77-f425e690c21b)
+![image](https://github.com/user-attachments/assets/187a3b43-412e-47b5-b883-c418479fcc7d)
 
 # Features
 
@@ -22,12 +22,24 @@ Allows you to see ship and player loadouts all at once. Click/hover over gun/pla
 </details>
 
 ## Loadout Manager
-Allows you to automatically accept loadout recommendations (class and loadout). There is currently no notification when a loadout is auto accepted.  
-You can set your preferred tool order and spotting tool when accepting recommendations. Auto accept isn't required for the sort function to work.
+Allows you to automatically accept loadout recommendations (class and loadout). Displays a notification when a loadout is auto accepted.  
+You can set your preferred tool order and spotting tool when accepting recommendations. Auto accept isn't required for the sort function to work.  
+![image](https://github.com/user-attachments/assets/38b6e154-8c52-4944-9beb-93026a354d64)
+
+- **CopyShipLoadout** (SCS 550): 
+  - Adds a "Copy Loadout" button to the footer of the UIShipCustomizationScreen. Works for your own ship and previewing other player's ships. (Yes, you can use this to mirror ships.)
+  - When clicked, you are prompted to select which ship preset you want to save to. Choices will show preset names if set. If copied ship model is the same as your active ship, "(active)" is added to your active preset.
+  - Press OK and your active ship is now the ship you copied. Displays a brief notification if enabled. "Ship loadout copied to {shipModelName} in preset {presetNumber}."
+  - Settings enabled by default.
+  - `loadout manager > copy ship loadout`
+  - `loadout manager > copy ship loadout notification`
+[Screenshot](https://github.com/user-attachments/assets/8cfc423c-7bec-4308-ab05-1ed960ce9402)
+[Video Demo](https://github.com/user-attachments/assets/7a07b7dd-f705-4b41-8b29-29772eab57c0)
 
 <details><summary>Settings</summary>
 
-![image](https://github.com/user-attachments/assets/7c3261b6-c1fe-4433-8379-873c300bbb9d)  
+![image](https://github.com/user-attachments/assets/b233b5ce-8b88-46e3-a919-306bb5b1aad0)  
+![image](https://github.com/user-attachments/assets/2143542b-1fa1-419b-a367-86de7a96fe5d)  
 ![image](https://github.com/user-attachments/assets/43059043-e253-4b80-8db6-dea51a36eb73)  
 ![image](https://github.com/user-attachments/assets/bb9e88c1-46ce-4734-b18d-050278dd715f)
 </details>

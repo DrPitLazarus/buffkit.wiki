@@ -102,16 +102,17 @@ Misc settings and fixes.
 
 ## Mod Match Timer Fix
 - **ModMatchTimerFix** ([SCS 489](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS489)): 
-  - Fixes the placement of the timer so it does not overlap the captain's order UI. Enabled by default.
+  - Fixes the placement of the timer so it does not overlap the captain's order UI.
   - Moves the timer down if the captain's order UI is active. If inactive, the timer is in its original position.
   - Updates the appearance to match the PvE timer UI. Settings are available to revert these changes individually.
+  - Settings enabled by default.
   - `mod match timer fix > hide minute leading zero`
   - `mod match timer fix > change font color to white` from yellow.
-  - `mod match timer fix > use serif font` from `Roboto Regular` to `PenumbraHalfSerifStd Reg`.
+  - `mod match timer fix > use serif font` from `Roboto Regular` to `PenumbraHalfSerifStd Reg`.  
 ![](https://github.com/trgk/buffkit/assets/17520601/50e5291d-efd1-4b9f-bf52-01dea4638628)
 
 <details><summary>Settings</summary>
 
-![image](https://github.com/user-attachments/assets/48047c79-fa34-49c0-9ebe-caa180b607ca)
+![image](https://github.com/user-attachments/assets/8286bcc0-3aab-4842-b074-886015a2ce9a)
 
 </details>

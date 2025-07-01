@@ -64,3 +64,38 @@ If `item selection panel` is enabled and `gun selection panel` is disabled, the 
 ![image](https://github.com/user-attachments/assets/48047c79-fa34-49c0-9ebe-caa180b607ca)
 
 </details>
+
+## Misc
+Misc settings and fixes.
+
+- **SkipIntroAndLauncher** ([SCS 486](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS486)): 
+  - Automatically clicks the play button on the launcher and skips the intro movie.
+  - `misc > skip launcher and intro`. Setting enabled by default.
+- **ForceSeasonalDecor** ([SCS 486](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS486)): 
+  - Ability to force on seasonal decor. Settings disabled by default.
+  - `misc > force seasonal fireworks`
+  - `misc > force seasonal spooky ai`
+  - `misc > force seasonal christmas trees`
+- **AchievementScreenState** ([SCS 489](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS489)): 
+  - Remembers the last state the screen was on and restores it the next time the screen is entered. 
+  - Except when "Go to Achievement" button is clicked. (Profile > Rewards)
+  - Remembers state for each tab (PvP, Co-op, Neutral) and restores it when switching between tabs.
+  - `misc > achievement screen state`. Setting enabled by default.
+- **GunAnimationFix** ([SCS 556](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS556)):
+  - Fix guns not playing per-shot fire animation when continuous fire (auto-fire) is enabled. Enjoy animations on: 
+    - L Flak
+    - L Carronade
+    - Mortar
+    - Banshee
+    - H Flak Mk. I
+    - Nemesis
+    - PvE: Tempest Mk. I, Gas Mortar
+  - Originally, continuous fire was meant to be used on guns that had continuous fire animations. For a long time, continuous fire was enabled on guns that didn't have those animations as a QoL feature to reduce clicking and as a result, per-shot animations didn't play. 
+  - This fix adds a fallback to play non-continuous fire animations and ensures gun animations and muzzle flash effects play correctly. In theory, all guns should work with continuous fire.  See code for the nerdy details. :D
+  - Setting `misc > gun animation fix` enabled by default.
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/d0aeaeaa-7a16-4ce5-8d54-7badbb73e259)
+
+</details>

@@ -116,3 +116,36 @@ Misc settings and fixes.
 ![image](https://github.com/user-attachments/assets/8286bcc0-3aab-4842-b074-886015a2ce9a)
 
 </details>
+
+## Ref Tools
+Tools for referees.  
+- **ForceStartModButton** ([SCS 521](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS521)):
+  - Adds a Force Start button to the match lobby footer. There is a confirm prompt. Enabled by default.
+  - `ref tools > force start mod button`  
+  ![image](https://github.com/user-attachments/assets/39d9e5d3-8056-4476-b55e-f68bcbdac4c1)
+- **FirstKillAnnouncement** ([SCS 364](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS364)):
+  - Announces `REF: FIRST KILL {TEAMNAME}` in match chat. Setting disabled by default.
+  - `ref tools > announce first kill`
+- **AutoStartTimer** ([SCS 364](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS364)):
+  - Automatically start the in-match mod timer for 20 minutes. Setting disabled by default.
+  - `ref tools > auto start timer`
+- **MapPicker** ([SCS 358](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS358)):
+  - Sorts map options alphabetically. No setting available.
+  - In the lobby mod change map screen, filter options to DM/VIP maps. Setting enabled by default.
+  - `ref tools > only show DM maps`
+- **ChaosRandomizer**:
+  - Displays a panel on the right in the lobby. 
+  - Button to randomize pilots and gunners. 
+  - Button to announce randomized players in match chat.
+  - `ref tools > chaos randomizer`
+- **AnnounceChanges** ([SCS 359](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS359)):
+  - In the lobby and when timer is running, announce ship and gun changes in match chat. Setting enabled by default.
+  - `ref tools > announce changes`
+
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/8d6ea338-47e4-4f59-9b07-31ac8f7f5a67)
+
+</details>
+
+

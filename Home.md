@@ -148,4 +148,31 @@ Tools for referees.
 
 </details>
 
+## Repair Cluster
+- **RepairCluster** ([SCS 501](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS501)): 
+  - Repair indicators are in a fixed position above the ship health bar UI. Setting disabled by default.
+  - Only available in PvE.
+  - Disables original offscreen logic and indicators. Original indicators on components remain.
+  - Indicators in the RepairCluster are a basic re-implementation of the originals and are not 1:1.
+  - Icons do not blink at all, flash between fire status, or have background/shadow icon.
+  - Health bar does not gradually change color based on health or have a background bar.
+  - Health bar turns orange at <= 50% and return white above that. If destroyed, icon is red and health bar is hidden. Health bar is hidden if full.
+  - A small fire or bigFire icon appears on top of the main icon in the top-right corner when the part is on... you know.  
+  - `repair cluster > repair cluster`  
+![RepairCluster](https://github.com/trgk/buffkit/assets/17520601/6bcd300e-e58c-42c5-b600-36c6964daa63)
+- **RepairCluster** ([SCS 549](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS549)): 
+  - New status indicators and progress bars have been added.
+  - `repair cluster > show status failsafe`. Display a green plus icon on indicator.
+  - `repair cluster > show status fireproof`. Display a blue waterdrop icon on indicator.
+  - `repair cluster > show bar repair progress`. Display rebuild or repair cooldown in thin white progress bar.
+  - `repair cluster > show bar active buff`. Display active buff in thin yellow (dynabuff) or blue (armor kit) progress bar.
+  - All settings enabled by default. Main `repair cluster > repair cluster` setting remains disabled by default.
+  - Still only available in PvE. Now available in practice modes.  
+ ![Screenshot](https://github.com/user-attachments/assets/a7d0d482-db74-450c-9776-b974dec78557)  
+[Video Demo](https://github.com/user-attachments/assets/db545c23-b8f6-4a4f-912c-0f0202a9ef75)
 
+<details><summary>Settings</summary>
+
+![image](https://github.com/user-attachments/assets/d7bf15f8-d5a3-40cf-a710-a541c73d7d52)
+
+</details>

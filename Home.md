@@ -6,9 +6,19 @@ When BuffKit is installed, you'll see a message in chat and a BuffKit button in 
 ![image](https://github.com/user-attachments/assets/9ece9831-75b5-4544-a7b9-cb498734b4dc)
 
 Click the BuffKit button to access its settings to enable/disable/customize features. Click categories to expand/collapse settings. Currently, there is no in-game description of what setting does besides its name. BuffKit settings cannot be modified inside a running match.  
-![image](https://github.com/user-attachments/assets/187a3b43-412e-47b5-b883-c418479fcc7d)
+<img height="550" alt="image" src="https://github.com/user-attachments/assets/05bcdf2e-1091-411c-8cfd-31bfb03ef698" />
+
 
 # Features
+
+## General
+- Key Binds
+  - `[F5]` ToggleMinimap: As spectator, display a minimap in the bottom-right corner. ([SCS 364](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS364))
+  - `[F6]` ToggleMatchUI: In a match, hide UI elements. ([SCS 400](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS400))
+- Chat Commands
+  - `/buffkit github`: Opens the BuffKit GitHub page in your browser. ([SCS 595](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS595))
+  - `/buffkit update`: Opens the latest BuffKit download page in your browser. ([SCS 556](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS556))
+
 
 ## Loadout Viewer
 Allows you to see ship and player loadouts all at once. Click/hover over gun/player loadouts to see tooltips. You can customize what tools you see per class, special abilities (PvE), faction, and the profile button.  
@@ -20,6 +30,11 @@ Allows you to see ship and player loadouts all at once. Click/hover over gun/pla
 ![image](https://github.com/user-attachments/assets/71884b5b-12f9-4afc-b115-3f39e79f792c)  
 ![image](https://github.com/user-attachments/assets/d883614c-6805-46c5-86d9-3eee183ba5cd)  
 </details>
+
+## LoadoutDragAndDrop ([SCS 598](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS598))
+- Allows you to quickly reorder your loadout by dragging and dropping on the class loadout screen. Original code by trgk.
+  ![LoadoutDragAndDrop](https://github.com/user-attachments/assets/1df47ea4-0db4-40b7-a27a-dbeffc931113)  
+  [Video Demo](https://github.com/user-attachments/assets/f068564e-7f8c-44ac-9f36-2f82ff2d3d6f)
 
 ## Loadout Manager
 Allows you to automatically accept loadout recommendations (class and loadout). Displays a notification when a loadout is auto accepted.  
@@ -100,7 +115,18 @@ Misc settings and fixes.
 
 </details>
 
-## Mod Match Timer Fix
+## LobbyTimeUI ([SCS 598](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS598))
+- Displays personal elapsed lobby time to the right of ship loadout button. If you leave lobby and rejoin, it will be reset.
+- Add setting `lobby time ui/lobby time ui display` enabled by default.
+![LobbyTimeUI](https://github.com/user-attachments/assets/d272470e-4dad-4f7c-94f4-fc0ec7227e9c)
+
+## MatchTimeUI ([SCS 598](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS598))
+- Displays elapsed match time under the compass, centered. Displays to the left of MatchModTimer if active. Moves UICrewOrdersDisplay down if active.
+- Add setting `match time ui/match time ui display` enabled by default.
+- MatchModTimer is now TextMeshProUGUI component. Font color remains yellow.
+![MatchTimeUI](https://github.com/user-attachments/assets/1465c892-93fb-4e52-b6cf-efa3034aeb9f)
+
+## Mod Match Timer Fix (Removed in [SCS 598](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS598))
 - **ModMatchTimerFix** ([SCS 489](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS489)): 
   - Fixes the placement of the timer so it does not overlap the captain's order UI.
   - Moves the timer down if the captain's order UI is active. If inactive, the timer is in its original position.
@@ -176,6 +202,12 @@ Tools for referees.
 ![image](https://github.com/user-attachments/assets/d7bf15f8-d5a3-40cf-a710-a541c73d7d52)
 
 </details>
+
+## ShipHealthUI ([SCS 595](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS595))
+- Displays ship core health as number and/or percent under ship health bar. Requested by Tindwunnel.
+- Available in non-PvP matches.
+- Add setting `ship health ui/ship health ui display: [Disabled (default), Number and Percent, Number, Percent]`.
+![ShipHealthUI](https://github.com/user-attachments/assets/26e26422-38c1-4491-a64a-b2a84633fb1a)
 
 ## Ship Loadout Notes
 - **ShipLoadoutNotes** ([SCS 489](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS489)): 

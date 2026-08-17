@@ -32,7 +32,7 @@ Allows you to see ship and player loadouts all at once. Click/hover over gun/pla
 </details>
 
 ## LoadoutDragAndDrop ([SCS 598](https://github.com/DrPitLazarus/buffkit/releases/tag/SCS598))
-- Allows you to quickly reorder your loadout by dragging and dropping on the class loadout screen. Original code by trgk.
+- Allows you to quickly reorder your loadout by dragging and dropping on the class loadout screen. Original code by trgk.  
   ![LoadoutDragAndDrop](https://github.com/user-attachments/assets/1df47ea4-0db4-40b7-a27a-dbeffc931113)  
   [Video Demo](https://github.com/user-attachments/assets/f068564e-7f8c-44ac-9f36-2f82ff2d3d6f)
 

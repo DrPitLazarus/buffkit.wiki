@@ -6,7 +6,7 @@ When BuffKit is installed, you'll see a message in chat and a BuffKit button in 
 ![image](https://github.com/user-attachments/assets/9ece9831-75b5-4544-a7b9-cb498734b4dc)
 
 Click the BuffKit button to access its settings to enable/disable/customize features. Click categories to expand/collapse settings. Currently, there is no in-game description of what setting does besides its name. BuffKit settings cannot be modified inside a running match.  
-<img height="550" alt="image" src="https://github.com/user-attachments/assets/05bcdf2e-1091-411c-8cfd-31bfb03ef698" />
+![image](https://github.com/user-attachments/assets/05bcdf2e-1091-411c-8cfd-31bfb03ef698)
 
 
 # Features
